@@ -102,7 +102,7 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		GivVj4XPTW4n7W8tzJNiMsocxAo=
+		XRVGjpJNUGS2HYu1iO79sWD1wVM=
 		</data>
 		<key>Modules/Maio.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
@@ -122,7 +122,7 @@
 		</data>
 		<key>Modules/Maio.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		Gm1VGHdpkOe90ZNsMELpjcjHs+8=
+		ZiFurq1XtQ34VggVtJ+KiR/T5LI=
 		</data>
 		<key>Modules/Maio.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
@@ -142,7 +142,7 @@
 		</data>
 		<key>Modules/Maio.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		WRUbjLJG2b1vVQdrFc8Dcmh3Ibk=
+		ZoRLOiOU5iKqW8hUjehnda41GbE=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -359,7 +359,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			hKIbcXpG5tpukK6ZEvijqMBjqFwunAbiUTGtahre788=
+			fPxmXsN88jdlnsCxAsVV96Y9hv0Tyq9fYhjxQS17c0M=
 			</data>
 		</dict>
 		<key>Modules/Maio.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
@@ -394,7 +394,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			YmugEYQvRWANnXbA3vT0iFxcHGot3m2I9noFZx7rMA8=
+			05Chw44IVfEwUN4lHsnFZ56Wp3HpTIfQczQGO2Q3vRU=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
